@@ -125,8 +125,8 @@ Use GitHub Issues for questions, missing sections and corrections.
 
 | 👤 Member | 🎭 Role |
 |---|---|
-| **Ezzat Karem** | Author and repository maintainer |
-| **Mo-AShe** | Contributor |
+| **Ezzat Karem** | Team member |
+| **Mo-AShe** | Team member |
 | **Ahmed Bayomi** | Team member |
 | **Zainap Shaapan** | Team member |
 | **Abdelrahim Osama** | Team member |
